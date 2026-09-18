@@ -56,6 +56,7 @@ ___
 
 # P
 
+* [Parlour](https://github.com/braedonsaunders/parlour) - Deterministic TypeScript card-game engine with a playable browser table for Blitz and Wild; live at https://parlour.cards.
 * [Plankter](https://codeberg.org/supercell/Plankter) - A short story set in space.
 * [Pure Ski Jumping](https://github.com/Yacubane/pure-ski-jumping) - Ski Jumping game with semi-realistic physics simulation and flat design graphics.
 
