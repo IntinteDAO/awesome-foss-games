@@ -57,6 +57,7 @@ ___
 
 # P
 
+* [Parlour](https://github.com/braedonsaunders/parlour) - Collection of 19+ browser and desktop card games (Blitz, Wild, Poker, Hearts, Solitaire, and more) with deterministic TypeScript engine and P2P WebRTC/Nostr multiplayer.
 * [Plankter](https://codeberg.org/supercell/Plankter) - A short story set in space.
 * [Pure Ski Jumping](https://github.com/Yacubane/pure-ski-jumping) - Ski Jumping game with semi-realistic physics simulation and flat design graphics.
 
